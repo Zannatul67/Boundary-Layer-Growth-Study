@@ -1,0 +1,37 @@
+# Boundary Layer Growth Study using Python
+
+## Description
+This project studies the development of the boundary layer over a flat surface using basic fluid mechanics principles. The objective is to analyze how boundary layer thickness changes along the surface as the fluid flows over it.
+
+The analysis is performed using Python with numerical calculations and visualization tools to observe the variation of boundary layer thickness with distance.
+
+## Objectives
+- Understand the concept of boundary layer development in fluid flow
+- Compute Reynolds number variation along the surface
+- Estimate boundary layer thickness for laminar flow
+- Visualize boundary layer growth using graphical analysis
+
+## Tools and Libraries
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+
+## Methodology
+1. Define fluid flow parameters such as velocity and viscosity.
+2. Compute Reynolds number along the plate length.
+3. Calculate boundary layer thickness using fluid mechanics relations.
+4. Visualize the growth of the boundary layer using plots.
+
+## Applications
+This project helps in understanding flow behavior near solid surfaces and has applications in:
+
+- Aerodynamics
+- Aircraft wing design
+- Fluid mechanics analysis
+- Boundary layer studies in engineering
+
+## Author
+Zannatul Firdous  
+B.Tech Mechanical Engineering  
+National Institute of Technology Sikkim
